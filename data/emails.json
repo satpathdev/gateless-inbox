@@ -1,0 +1,155 @@
+[
+  {
+    "id": "welcome",
+    "from": "satoshi <satoshi@vistomail.com>",
+    "to": "You <you@localhost>",
+    "subject": "(no subject)",
+    "date": "Sat, 14 Mar 2009 14:02:03 -0700",
+    "body": "Welcome.\n\nThis inbox is pulled from my drafts and received mail folders, circa 2009-2010. None of it is real. Every email you open costs 21 sats, paid over Lightning via Nostr Wallet Connect. Some are spam. Some are drafts I never sent. None of it is canonical. No wisdom. No hints. No pre-mine.\n\nClick \"Open next email (21 sats)\" to continue.\n\n- S",
+    "free": true
+  },
+  {
+    "id": "prince-21m",
+    "from": "Prince Adebayo <prince.adebayo@consultant.com>",
+    "to": "satoshi@vistomail.com",
+    "subject": "MOST URGENT - TRANSFER OF $21,000,000 USD TO DIGITAL TOKEN",
+    "date": "Mon, 06 Apr 2009 03:11:42 +0100",
+    "body": "Dear Beloved Friend,\n\nI am Prince Adebayo of the Royal House of Nigeria. I have inherited the sum of twenty-one million United States Dollars ($21,000,000 USD) which is currently trapped in a bank account due to the political instability of our country.\n\nMy son, who is studying computer science at the Lagos Polytechnic, has told me of your invention of a peer-to-peer electronic cash system. I wish to convert the full amount of my inheritance to your new digital token.\n\nPlease advise on the exchange rate. I am prepared to offer you a commission of 40% of the total for your assistance in this holy endeavour.\n\nI await your urgent reply.\n\nYours in faith,\nPrince Adebayo"
+  },
+  {
+    "id": "compile-help",
+    "from": "mattias_87 <mattias.ekberg.87@hotmail.com>",
+    "to": "satoshi@vistomail.com",
+    "subject": "build failing - missing boost headers",
+    "date": "Tue, 28 Apr 2009 19:44:17 -0500",
+    "body": "hi\n\ni downloaded the source code from sourceforge and ran make on my laptop (ubuntu 8.10) and i'm getting:\n\nfatal error: boost/filesystem.hpp: No such file or directory\n\ni've installed libboost1.35-dev but that doesn't seem to have it? am i missing something.\n\nalso the code uses openssl but the configure script doesn't check for it. i had to add -lssl -lcrypto manually. is that a bug or am i doing something wrong.\n\nthanks, this project is fascinating. i read the paper 3 times\n\n/m"
+  },
+  {
+    "id": "fbi-casual",
+    "from": "M. Harrison <mharrison.cyber@fbi-justice.gov.us>",
+    "to": "satoshi@vistomail.com",
+    "subject": "Some questions about your paper",
+    "date": "Thu, 21 May 2009 09:15:22 -0400",
+    "body": "Dr. Nakamoto,\n\nMy name is Special Agent Harrison with the Cyber Division of the Federal Bureau of Investigation. I came across your whitepaper \"Bitcoin: A Peer-to-Peer Electronic Cash System\" in the course of routine research and had a few questions I was hoping you could help with.\n\n  1) The system appears to allow persons to transact without any clearing institution. Is this correct?\n  2) In the event of criminal activity, what mechanism exists for law enforcement to reverse fraudulent transfers?\n  3) Are transactions visible to a central authority, or are they genuinely peer-to-peer?\n  4) Do you have a physical address where we could discuss these matters in person?\n\nI appreciate your time and look forward to a productive conversation.\n\nBest regards,\nM. Harrison\nSpecial Agent, FBI Cyber Division"
+  },
+  {
+    "id": "libertarian-dad",
+    "from": "Bradley Olsen <btcforliberty@gmx.net>",
+    "to": "satoshi@vistomail.com",
+    "subject": "YOU WILL DESTROY THE FED BY 2012",
+    "date": "Sun, 12 Jul 2009 22:48:01 -0600",
+    "body": "Satoshi,\n\nI have been following your project since the whitepaper dropped. I run a small machine shop in Nevada and have been stacking silver for the last fifteen years preparing for the dollar collapse.\n\nI want you to know: your system will end the Federal Reserve within three years. I have done the math. At current adoption curves we hit hyperbitcoinisation by Q3 2011 at the latest, Q1 2012 at worst.\n\nI have attached my updated adoption model. The \"meteoric adoption\" column is the one to focus on. Note that my \"realistic\" column also predicts the end of fiat.\n\nAlso I think you should consider a logo with an eagle on it. It would help with the American patriot market.\n\nLiberty forever,\nBrad\n\n[Attachment: bitcoin_adoption_model_v7.xls - blocked by your antivirus]"
+  },
+  {
+    "id": "economist-rebuttal",
+    "from": "Dr. Henry Abernathy <h.abernathy@econreview.org>",
+    "to": "satoshi@vistomail.com",
+    "subject": "A polite rebuttal of your proposal",
+    "date": "Wed, 05 Aug 2009 10:02:11 -0400",
+    "body": "Mr. Nakamoto,\n\nI have read your whitepaper with interest and must note several fatal flaws:\n\n1. Without intrinsic value, \"bitcoins\" cannot function as money. Monetary theory has established since Menger (1892) that viable currencies emerge from commodities with prior utility. Your system proposes the opposite causal direction, which is unprecedented and, frankly, theoretically incoherent.\n\n2. A currency without a central issuer has no mechanism for elastic supply during downturns. Your fixed 21 million cap will produce catastrophic deflation at any meaningful adoption level.\n\n3. The energy cost of proof-of-work scales linearly with network value. This is economically irrational - real productive activity generates real goods.\n\nI would be happy to discuss these objections at length. You appear to be a capable technologist; it would be a shame to see your skills wasted on a monetary scheme that cannot, and will not, succeed.\n\nSincerely,\nDr. Henry Abernathy\nSenior Fellow, Institute for Sound Money"
+  },
+  {
+    "id": "journalist",
+    "from": "Imogen Hart <i.hart@thebitwire.example>",
+    "to": "satoshi@vistomail.com",
+    "subject": "Request for comment - feature on digital cash schemes",
+    "date": "Fri, 18 Sep 2009 14:33:09 +0100",
+    "body": "Dear Mr. Nakamoto,\n\nI am a staff writer with The Bitwire covering cryptography and digital privacy. I am preparing a feature on the history of digital cash proposals - from DigiCash through b-money and Hashcash - and would like to include your Bitcoin system as the most recent entry.\n\nWould you be available for a short phone interview? I have a few specific questions:\n\n  - What is your background in cryptography?\n  - Are you affiliated with any academic institution?\n  - What city/country are you based in?\n  - Is \"Satoshi Nakamoto\" your real name?\n\nI work to a tight deadline. Please let me know within the week if you can participate. I am of course happy to grant anonymity if preferred.\n\nBest regards,\nImogen Hart\nThe Bitwire"
+  },
+  {
+    "id": "eager-student",
+    "from": "kevin <kjung.berkeley@gmail.example>",
+    "to": "satoshi@vistomail.com",
+    "subject": "can i write my phd on bitcoin",
+    "date": "Mon, 19 Oct 2009 02:14:56 -0700",
+    "body": "hey satoshi!!\n\ni just read your paper and i think i am genuinely going to change my phd topic. my advisor is going to kill me. i was supposed to be working on distributed consensus under byzantine failure models but honestly this feels like the actual solution to the problem everyone has been stuck on for 20+ years\n\nquestions:\n1) can i cite your paper? is there a journal version anywhere or do i just cite the bitcoin.org pdf?\n2) what are you working on next? i would love to help\n3) are you going to present at CRYPTO next year? i will buy you a coffee\n4) are you a single person or a group? if group please let me know so i can cite correctly\n\ni can't sleep. this is the coolest thing i've ever read.\n\nkevin"
+  },
+  {
+    "id": "vc-offer",
+    "from": "Chad Weatherfield III <chad@cedarhill-alt.partners>",
+    "to": "satoshi@vistomail.com",
+    "subject": "Series A funding opportunity - let's chat",
+    "date": "Tue, 03 Nov 2009 08:00:00 -0800",
+    "body": "Satoshi,\n\nMy firm has been watching your project with considerable interest. We're prepared to lead a $5M Series A at a $25M pre-money valuation, contingent on standard due diligence and the following:\n\n  • Incorporation as a Delaware C-Corp\n  • 4-year vesting on founder equity (1-year cliff)\n  • We take 2 of 5 board seats\n  • Full KYC/AML compliance roadmap within 90 days\n  • Standard IP assignment (all future cryptocurrency-adjacent work assigned to NewCo)\n\nHappy to fly out to meet in person. Where are you based? We have offices in Sand Hill Road, Palo Alto, and NYC; happy to come to you.\n\nDon't sleep on this one. The window is closing.\n\nChad Weatherfield III\nGeneral Partner, Cedar Hill Alternative Partners"
+  },
+  {
+    "id": "peerpay-legal",
+    "from": "Legal Department <legal-notices@peerpay.example>",
+    "to": "satoshi@vistomail.com",
+    "subject": "Cease and Desist - Patent Infringement",
+    "date": "Thu, 19 Nov 2009 15:22:10 -0800",
+    "body": "Mr. Nakamoto,\n\nIt has come to our attention that your published work titled \"Bitcoin: A Peer-to-Peer Electronic Cash System\" describes a methodology for transferring value between parties without intermediation. This appears to infringe upon PeerPay Holdings, Inc.'s patents covering online peer-to-peer payment technology, including but not limited to US Patent Nos. 7,194,437 and 6,675,153.\n\nYou are hereby formally notified to:\n\n  1. Immediately cease all publication, distribution, and development of the Bitcoin software.\n  2. Remove the \"Bitcoin: A Peer-to-Peer Electronic Cash System\" whitepaper from all online locations under your control.\n  3. Provide a full accounting of any and all persons or entities who have received, downloaded, or otherwise accessed the subject software.\n\nFailure to comply within 14 business days will result in legal action.\n\nVery truly yours,\nPaul R. Gunderson\nDeputy General Counsel\nPeerPay Holdings, Inc."
+  },
+  {
+    "id": "mailer-daemon",
+    "from": "Mail Delivery Subsystem <mailer-daemon@mail.vistomail.com>",
+    "to": "satoshi@vistomail.com",
+    "subject": "Undeliverable: Alternative to fractional reserve banking",
+    "date": "Sat, 28 Nov 2009 11:47:00 +0000",
+    "body": "This is an automatically generated Delivery Status Notification.\n\nDelivery to the following recipients failed permanently:\n\n    no-reply@federalreserve.example\n\nRemote server returned:\n  550 5.7.1 Message blocked: recipient address has subscribed to our anti-spam service. Please do not contact this mailbox again.\n\n----- Original message headers -----\nFrom: satoshi <satoshi@vistomail.com>\nTo: no-reply@federalreserve.example\nSubject: Alternative to fractional reserve banking - available now\n-----"
+  },
+  {
+    "id": "magickcoin-pivot",
+    "from": "Ryo Tanaka <ryo@magickcoin.exchange>",
+    "to": "satoshi@vistomail.com",
+    "subject": "Business model question - we need a central ledger",
+    "date": "Mon, 07 Dec 2009 10:55:31 +0900",
+    "body": "Satoshi-san,\n\nMy team and I are launching MagickCoin Exchange - an online trading platform for Bitcoin against fiat currencies. We are very excited.\n\nOne technical question. Our business plan requires us to maintain a central ledger of customer balances in our own database, which we will periodically reconcile against the blockchain. This is necessary for performance - we estimate we will need to handle at least 50 trades per day at peak.\n\nIs this compatible with your vision for Bitcoin? Our investors are nervous about the \"decentralised\" messaging and want us to pivot to a custodial model. We have prepared a short whitepaper explaining why custodial exchanges are the natural evolution of Bitcoin.\n\nI attach it for your comments.\n\nRespectfully,\nRyo Tanaka\nFounder & CEO, MagickCoin Exchange\n\n[Attachment: why_custodial_is_inevitable_v2.pdf - removed]"
+  },
+  {
+    "id": "bitcoind-cron",
+    "from": "bitcoind <satoshi@localhost>",
+    "to": "satoshi@localhost",
+    "subject": "[cron] Block 30000 mined",
+    "date": "Wed, 09 Dec 2009 03:15:02 -0000",
+    "body": "Block height: 30000\nDifficulty: 1.00\nTotal blocks mined by this node today: 142\nHashrate (1h avg): 7.2 MH/s\nOrphaned blocks (24h): 0\n\nChain tip:\n  hash:   000000002a22cfee1f2c846adbd12b3e183d4f97683f85dad08a79780a84bd55\n  height: 30000\n  nonce:  1659424634\n  time:   1260327302\n\nMempool size:  0\nMempool bytes: 0\n\nWallet balance: 1,832,050.00 BTC\n(unrealised - see you in 2017)"
+  },
+  {
+    "id": "domain-squatter",
+    "from": "Darren <darren@domainmogul.biz>",
+    "to": "satoshi@vistomail.com",
+    "subject": "BITCOIN.NET available - serious inquiries only",
+    "date": "Fri, 18 Dec 2009 13:04:41 -0500",
+    "body": "hi\n\nsaw your project. i own bitcoin.net, registered 2007. prepared to part with it for 0.5 BTC.\n\ni also own:\n  - buybitcoin.com            (1.0 BTC)\n  - realbitcoin.com           (0.8 BTC)\n  - thebitcoin.com            (2.0 BTC, premium)\n  - officialbitcoin.com       (4.0 BTC, PREMIUM)\n  - bitcoinofficial.com       (5.0 BTC, ULTRA PREMIUM)\n\nthese are bargain prices and will not last. motivated seller.\n\nalso cryptocoin.com for 10.0 BTC if you're interested in a rebrand.\n\nd"
+  },
+  {
+    "id": "gpu-trade",
+    "from": "anon_27 <crypto_enthusiast_27@yahoo.example>",
+    "to": "satoshi@vistomail.com",
+    "subject": "10000 BTC for a decent graphics card??",
+    "date": "Sat, 09 Jan 2010 17:28:55 -0800",
+    "body": "hey. sorry random email.\n\ni've been mining with my laptop cpu for a few months now and have accumulated roughly 10000 BTC. at current prices this is worth approximately $0 USD. ha.\n\nhowever i really want to play crysis on max settings. do you think anyone would trade me a GTX 285 for the full balance? or even an 8800 GTX would do.\n\ni know nobody will accept but worth a shot. if bitcoin is still worth nothing in 5 years i will feel silly. if it's worth something i will feel silly. either way, silly feeling inbound.\n\nany thoughts welcome\n\nthanks\nanon"
+  },
+  {
+    "id": "privacy-noob",
+    "from": "worried_citizen_1984 <w_c_1984@hushmail.example>",
+    "to": "satoshi@vistomail.com",
+    "subject": "how do i make my transactions invisible",
+    "date": "Thu, 04 Feb 2010 04:12:38 +0000",
+    "body": "hi\n\ni want to use bitcoin but i need my transactions to be completely invisible to:\n\n  - the government\n  - my wife\n  - the bank\n  - google\n  - my isp\n  - the NSA\n  - aliens (if applicable)\n  - anyone named dave (old coworker, long story)\n\ni've read the whitepaper twice and i'm not sure if this is possible. can you recommend some tips? i'm willing to pay for a one-on-one consultation over encrypted email.\n\nplease do not forward this to anyone named dave.\n\nthanks\nw_c"
+  },
+  {
+    "id": "draft-unsent",
+    "from": "[DRAFT - Not Sent]",
+    "to": "[recipient removed]",
+    "subject": "Re: Re: Re: about the supply cap",
+    "date": "Sun, 11 Apr 2010 01:44:19 +0000",
+    "body": "Look, I've thought about this for a long time and the answer is no.\n\nIf the cap is raised the system isn't Bitcoin anymore. It's something else. You can build that something else if you want. I'll even help. But this one is done.\n\nI know this isn't what you want to hear. I know the math you ran looks compelling. But you're solving a problem the system isn't trying to solve. Not everything that scales needs to\n\n[draft was never completed or sent]"
+  },
+  {
+    "id": "conspiracy",
+    "from": "REDACTED <anon_1776@protonmail-invites-only.example>",
+    "to": "satoshi@vistomail.com",
+    "subject": "I KNOW WHO YOU REALLY ARE",
+    "date": "Thu, 20 May 2010 02:17:33 +0000",
+    "body": "I know.\n\nI won't say it out loud. I won't post it on bitcointalk. I respect the operation. But I know.\n\nThe way you word things. The C++ style. The specific choice of SHA-256 over Whirlpool. The timezone of your commits. The specific British spelling of certain words (\"favour\", \"colour\") mixed with Americanisms (\"math\" not \"maths\"). The fact that you stopped posting during certain hours every Friday.\n\nI am not the first to put this together. There is a small group of us. We are not going to out you. But we need to know: is this a psyop, a grant project, or what?\n\nBlink twice if it's a grant project.\n\n(I realise you can't blink via email. But you know what I mean.)"
+  },
+  {
+    "id": "future-mail",
+    "from": "Satoshi (future) <s@2041.eternal>",
+    "to": "satoshi@vistomail.com",
+    "subject": "Don't do it",
+    "date": "Thu, 13 Apr 2028 14:02:00 +0000",
+    "body": "Hi past me,\n\nThis shouldn't be possible. Somehow the relay bridge at timenode.eternal routed this back to 2009. Either this works or it doesn't. If you're reading this it worked.\n\nA few notes:\n\n1. The genesis coinbase message is fine. Leave it. You're going to get asked about it 80,000 times anyway.\n\n2. When a certain contributor asks about offline storage, give him the answer. The one you've been sitting on. He'll know what to do with it.\n\n3. Stop using your main email for the development mailing list. This has already caused problems that haven't happened yet.\n\n4. In December 2010, a major leak organisation is going to reach out. Say no but say it nicely. It's complicated and I'm still trying to fix it from this side.\n\n5. You're doing fine. It works. The thing you're worried about (the one you haven't told anyone about yet) doesn't happen. The other thing (the one you HAVE told someone about) happens exactly as you feared. Plan accordingly.\n\nDon't reply. This relay is one-way.\n\n- future you"
+  }
+]
